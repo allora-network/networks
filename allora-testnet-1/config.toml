@@ -212,7 +212,7 @@ laddr = "tcp://0.0.0.0:26656"
 external_address = ""
 
 # Comma separated list of seed nodes to connect to
-seeds = "10ba56af152b073c710575fab3ae2b47a3c639c7@34.83.237.142:26656,9eae7ef1bd99d79e950d8294383777716fcc261e@35.227.168.106:26656,06c2b86289972e756795cc3f5390ab09a5fae33d@seed-2.testnet.allora.network:26656,0415f16df6403d1060f1ec14d5909443434d842d@8.229.70.200:26656"
+seeds = "10ba56af152b073c710575fab3ae2b47a3c639c7@34.83.237.142:26656,9eae7ef1bd99d79e950d8294383777716fcc261e@35.227.168.106:26656"
 
 # Comma separated list of nodes to keep persistent connections to
 persistent_peers = ""
